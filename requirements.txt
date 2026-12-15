@@ -1,0 +1,3 @@
+numpy>=1.24
+# Only needed for scripts/make_preview.py; the model itself is NumPy-only.
+matplotlib>=3.6

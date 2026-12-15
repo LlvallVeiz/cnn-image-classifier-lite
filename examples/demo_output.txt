@@ -1,0 +1,40 @@
+epoch  1/15  train_loss=0.3093  train_acc=0.9044  val_loss=0.3265  val_acc=0.9150
+epoch  2/15  train_loss=0.0760  train_acc=0.9900  val_loss=0.0967  val_acc=0.9725
+epoch  3/15  train_loss=0.0403  train_acc=0.9919  val_loss=0.0569  val_acc=0.9875
+epoch  4/15  train_loss=0.0231  train_acc=0.9938  val_loss=0.0388  val_acc=0.9875
+epoch  5/15  train_loss=0.0132  train_acc=0.9988  val_loss=0.0285  val_acc=0.9975
+epoch  6/15  train_loss=0.0072  train_acc=1.0000  val_loss=0.0238  val_acc=0.9900
+epoch  7/15  train_loss=0.0050  train_acc=1.0000  val_loss=0.0178  val_acc=0.9975
+epoch  8/15  train_loss=0.0032  train_acc=1.0000  val_loss=0.0171  val_acc=0.9950
+epoch  9/15  train_loss=0.0037  train_acc=1.0000  val_loss=0.0180  val_acc=0.9925
+epoch 10/15  train_loss=0.0018  train_acc=1.0000  val_loss=0.0143  val_acc=0.9925
+epoch 11/15  train_loss=0.0014  train_acc=1.0000  val_loss=0.0143  val_acc=0.9900
+epoch 12/15  train_loss=0.0012  train_acc=1.0000  val_loss=0.0130  val_acc=0.9925
+epoch 13/15  train_loss=0.0011  train_acc=1.0000  val_loss=0.0150  val_acc=0.9900
+epoch 14/15  train_loss=0.0009  train_acc=1.0000  val_loss=0.0120  val_acc=0.9950
+epoch 15/15  train_loss=0.0008  train_acc=1.0000  val_loss=0.0114  val_acc=0.9950
+
+parameters: 17956
+test loss: 0.0186
+test accuracy: 0.9940 (497/500 correct)
+confusion matrix (rows=true, cols=predicted):
+true\pred    circle    square  triangle     cross
+   circle       123         2         0         0
+   square         0       125         0         0
+ triangle         0         0       124         1
+    cross         0         0         0       125
+per-class precision / recall / F1:
+     circle: 1.0000 / 0.9840 / 0.9919
+     square: 0.9843 / 1.0000 / 0.9921
+   triangle: 1.0000 / 0.9920 / 0.9960
+      cross: 0.9921 / 1.0000 / 0.9960
+
+sample predictions (first 8 test images):
+  [OK ] true=   circle  pred=   circle  circle=1.000 square=0.000 triangle=0.000 cross=0.000
+  [OK ] true= triangle  pred= triangle  circle=0.000 square=0.000 triangle=1.000 cross=0.000
+  [OK ] true=   circle  pred=   circle  circle=1.000 square=0.000 triangle=0.000 cross=0.000
+  [OK ] true=   square  pred=   square  circle=0.000 square=1.000 triangle=0.000 cross=0.000
+  [OK ] true=   circle  pred=   circle  circle=0.999 square=0.000 triangle=0.000 cross=0.001
+  [OK ] true= triangle  pred= triangle  circle=0.000 square=0.000 triangle=1.000 cross=0.000
+  [OK ] true=   circle  pred=   circle  circle=0.999 square=0.000 triangle=0.001 cross=0.000
+  [OK ] true= triangle  pred= triangle  circle=0.000 square=0.000 triangle=1.000 cross=0.000

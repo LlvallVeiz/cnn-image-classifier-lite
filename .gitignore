@@ -1,0 +1,17 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Trained weights and generated datasets (regenerate with the CLI / data module)
+*.npz
+*.npy
+data/
+
+# Local tooling
+.pytest_cache/
+.ipynb_checkpoints/
